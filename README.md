@@ -33,6 +33,6 @@ Hi there! I'm a **Senior Technician in Computer Systems Administration**, curren
 ## 📫 How to Reach Me
 
 - 📧 Email: [info@cansinez.es]  
-- 💼 LinkedIn: [[YourLinkedInProfile](https://www.linkedin.com/in/santiago-a-27aa8174/)]
+- 💼 LinkedIn: [satienza](https://www.linkedin.com/in/santiago-a-27aa8174/)
 
 Thanks for visiting my profile! 👋
